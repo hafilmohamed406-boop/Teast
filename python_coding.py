@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1F5FMzgN3qkAn9Bs84-C3pD01sQRd_ZkV
 """
 
-items = []
+items = [] 
 
 def add_items():
     code = input("Item code: ")
