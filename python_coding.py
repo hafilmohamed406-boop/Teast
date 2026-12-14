@@ -39,6 +39,7 @@ def sell_items():
                 item["quantity"] -= qty
                 print("Total:", qty * item["price"])
                 return
+        else :
             print("Invalid or insufficient stock!")
             return
     print("Item not found!")
